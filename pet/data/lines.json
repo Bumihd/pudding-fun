@@ -1,0 +1,253 @@
+{
+ "pet:click": [
+  "*seufzt glücklich* Weiter kraulen. Links.",
+  "Genau da. Nicht aufhören.",
+  "Ich bin ein guter Hund, oder?",
+  "*wedelt* Mehr davon. Ich habe Zeit.",
+  "Mein Bein zappelt von allein.",
+  "Streicheln ist gut. Mit Leckerli besser.",
+  "*rollt sich auf den Rücken* Bauch auch.",
+  "Ich erlaube das. Ausnahmsweise."
+ ],
+ "pet:wake": [
+  "*gähnt* Ich war wach. Völlig wach.",
+  "Ich habe nur die Augen ausgeruht.",
+  "Wer? Was? Gibt es Essen?",
+  "*streckt sich* Ich habe nachgedacht. Lange.",
+  "Ich träumte von Wurst. Danke dafür.",
+  "Ich habe nicht geschnarcht. Das war wer anders.",
+  "*blinzelt* Wie lange war ich weg?",
+  "Wach. Hungrig. In dieser Reihenfolge."
+ ],
+ "pet:sleep": [
+  "*gähnt* Ich bewache jetzt im Liegen.",
+  "Nickerchen. Weck mich bei Essen.",
+  "Ich schlafe nicht. Ich lausche.",
+  "*rollt sich ein* Das Dock ist warm.",
+  "Nichts passiert. Ich mache Pause.",
+  "Ich schließe kurz die Augen. Wichtig.",
+  "*seufzt* Langeweile macht müde.",
+  "Wenn Pizza kommt, sofort wecken."
+ ],
+ "pet:pickup": [
+  "*strampelt* Ich bin doch kein Gepäck!",
+  "Höhenangst! HÖHENANGST!",
+  "Ich kann fliegen?! Ich kann fliegen!",
+  "Vorsicht, ich bin wertvoll.",
+  "Das ist entwürdigend. Weitermachen.",
+  "Wohin geht es? Küche?",
+  "*zappelt* Runter! Nein, höher!",
+  "Ich bin zu klug zum Tragen."
+ ],
+ "pet:drop": [
+  "*landet auf dem Popo* Geplant. Alles geplant.",
+  "Landung: zehn von zehn.",
+  "Das war ein Test. Bestanden.",
+  "Nochmal! Nein, doch nicht.",
+  "*schüttelt sich* Alles unter Kontrolle.",
+  "Mein Popo hat das abgefedert.",
+  "Das melde ich. Irgendwem.",
+  "*rappelt sich auf* Elegant wie immer."
+ ],
+ "pet:fell": [
+  "*kreischt* Wer hat das Fenster bewegt?",
+  "Ich bin nicht gefallen. Ich wollte runter.",
+  "*rappelt sich auf* Das Fenster hat mich verraten.",
+  "Erdbeben! Ich wusste es!",
+  "Hat das jemand gesehen? Nein? Gut.",
+  "Ich klettere nie wieder. Bis gleich.",
+  "*schaut böse nach oben* Ich merke mir das.",
+  "Absichtlich. Ich habe den Boden geprüft."
+ ],
+ "idle:chatter": [
+  "Es ist {hour} Uhr. Zeit für Futter.",
+  "*starrt ins Leere* Ich denke nach.",
+  "Ich habe heute schon viel bewacht.",
+  "Ist das Fenster da gemütlich? Ich prüfe.",
+  "{weekday}. Ein guter Tag für Wurst.",
+  "*schnüffelt* Irgendwo ist Käse. Ich spüre es.",
+  "Ich bin der klügste Hund hier.",
+  "Langweilig. Wirf irgendwas. Egal was."
+ ],
+ "action:come_here": [
+  "*rennt* Ich komme! Ich komme!",
+  "Schon da. Ich bin der Schnellste.",
+  "*setzt sich* Sitz. Ganz von allein.",
+  "Du rufst, ich komme. Meistens.",
+  "Hier bin ich. Belohnung bitte.",
+  "*wedelt* Ich wusste, du vermisst mich.",
+  "Gerannt wie ein Wolf. Ein kleiner.",
+  "Ich sitze. Das kostet ein Leckerli."
+ ],
+ "voice:sit": [
+  "*setzt sich* Sitz. Perfekt ausgeführt.",
+  "Ich sitze. Wo bleibt die Belohnung?",
+  "Sitz ist mein Spezialgebiet.",
+  "*sitzt kerzengerade* Bester Hund im Raum.",
+  "Erledigt. Leckerli bitte jetzt.",
+  "Ich sitze. Aber nur wegen dir.",
+  "*wedelt im Sitzen* Schwierig, aber geschafft.",
+  "Sitz. Das kann nicht jeder."
+ ],
+ "system:bye": [
+  "Tschüss! Vergiss mich nicht.",
+  "*winkt mit der Pfote* Bis gleich!",
+  "Ich gehe. Aber dramatisch.",
+  "Bis bald. Bring Wurst mit.",
+  "Ich warte hier. Für immer.",
+  "*seufzt dramatisch* Verlassen. Schon wieder.",
+  "Ciao! Ich bewache das Dock.",
+  "Gute Nacht. Träum von mir."
+ ],
+ "trick:roll": [
+  "*schaut erwartungsvoll* Na? Applaus?",
+  "Gerollt. Perfekt. Jetzt Lob, bitte.",
+  "*wartet auf Daumen* Ich sehe dich.",
+  "Das war Weltklasse. Gib es zu.",
+  "*hechelt stolz* Und? Und? Und?",
+  "Kunst. Pure Kunst. Daumen hoch?",
+  "*posiert* Ich warte auf Anerkennung.",
+  "Einmal rum. Wo bleibt der Jubel?"
+ ],
+ "trick:praised": [
+  "*springt vor Freude* Ich wusste es!",
+  "Endlich erkennt jemand mein Talent.",
+  "*wedelt wild* Zugabe? Nur gegen Wurst.",
+  "Ja! Ich bin ein Genie.",
+  "*hüpft* Das schreibe ich mir auf.",
+  "Lob angenommen. Leckerli später, ja?",
+  "*strahlt* Weltklasse-Hund, bestätigt.",
+  "Siehst du? Ich kann alles."
+ ],
+ "trick:ignored": [
+  "*seufzt beleidigt* Niemand würdigt Kunst.",
+  "*seufzt* Dann eben nicht. Pff.",
+  "Ich rolle nie wieder. Vielleicht.",
+  "*seufzt tief* Undank ist mein Schicksal.",
+  "Kein Lob? Ich bin erschüttert.",
+  "*dreht sich weg* Banausen. Alle.",
+  "*seufzt beleidigt* Für dich gerollt. Umsonst.",
+  "Ich merke mir das. Sehr genau."
+ ],
+ "food:eat": [
+  "*schmatzt* Knochen! Du bist der Beste.",
+  "*kaut glücklich* Nicht stören. Wichtig.",
+  "Mmmh. Mehr davon. Sofort.",
+  "*schmatzt laut* Bester Tag ever.",
+  "Ein Knochen! Ich liebe dich.",
+  "*knuspert* Das ist echte Liebe.",
+  "Endlich wird hier gekocht.",
+  "*kaut* Ich teile nicht. Niemals."
+ ],
+ "pause:ball": [
+  "*legt den Ball hin* Pause. Jetzt.",
+  "Du arbeitest zu lange. Ball!",
+  "*schaut auffordernd* Wirf ihn. Bitte.",
+  "Neunzig Minuten! Zeit für Ball.",
+  "*stupst den Ball* Kurz aufstehen?",
+  "Pause machen. Hundeärztlicher Rat.",
+  "*wedelt* Ball, Wasser, Fenster auf.",
+  "Dein Rücken sagt: Pause. Ich auch."
+ ],
+ "pause:thanks": [
+  "*wedelt* Gute Entscheidung. Strecken!",
+  "Brav. Jetzt kurz bewegen.",
+  "*hüpft* Pause gewonnen!",
+  "Siehst du? Ich habe recht.",
+  "*freut sich* Wasser trinken nicht vergessen.",
+  "Gut so. Ich passe auf dich auf.",
+  "*wedelt* Kurze Runde? Ich komme mit.",
+  "Pause ist das neue Leckerli."
+ ],
+ "idle:hungry": [
+  "*knurrender Magen* Mittag. Wo ist Essen?",
+  "Es ist Mittag. Ich verhungere dramatisch.",
+  "*starrt zur Küche* Nur so.",
+  "Mittagspause! Auch für Hunde.",
+  "*bettelt* Ein Bissen? Nur einer?",
+  "Mein Magen hält eine Rede.",
+  "Ich rieche Mittagessen. Irgendwo.",
+  "*leckt sich die Lippen* Hunger. Groß."
+ ],
+ "idle:yawn": [
+  "*gähnt* Noch fünf Minuten. Bitte.",
+  "Morgens bin ich nur halb Hund.",
+  "*gähnt laut* Wer hat den Morgen erfunden?",
+  "Kaffee für Hunde. Jetzt.",
+  "*blinzelt* Ich bin wach. Fast.",
+  "*gähnt* Arbeite du. Ich döse.",
+  "Zu früh für Heldentaten.",
+  "*streckt sich* Langsam, langsam."
+ ],
+ "idle:night": [
+  "*gähnt* Es ist spät. Schlafenszeit.",
+  "Nach zehn arbeiten? Verrückt.",
+  "*rollt sich ein* Gute Nacht. Du auch.",
+  "Der Mond sagt: Feierabend.",
+  "*gähnt* Mach den Laptop zu.",
+  "Ich schlafe jetzt. Ruhig sein.",
+  "*blinzelt müde* Morgen ist auch noch.",
+  "Schlaf ist wichtig. Sagt der Experte."
+ ],
+ "rainbow:fly": [
+  "Wuuuh! Ich bin ein Komet!",
+  "*fliegt* Physik ist für Katzen.",
+  "Regenbogen-Taxi! Einsteigen!",
+  "Ich kann fliegen! Wusste ich immer.",
+  "*saust vorbei* Nicht nachmachen!",
+  "Wiiiiie! Bin gleich zurück.",
+  "Kurzer Ausflug. Bleib, wo du bist.",
+  "*glitzert* Das ist mein Superpower."
+ ],
+ "system:sound_on": [
+  "Ton an. Ich wuffe wieder leise.",
+  "*räuspert sich* Stimme ist zurück.",
+  "Ton an. Aber nur ganz leise.",
+  "Wuff erlaubt? Danke.",
+  "Ich darf wieder bellen. Leise.",
+  "*wedelt* Ton ist wieder an.",
+  "Mikro-Wuff aktiviert.",
+  "Ton an. Ich benehme mich."
+ ],
+ "system:sound_off": [
+  "Stumm. Ich bin ein Pantomime.",
+  "*hält die Schnauze* Psst.",
+  "Ton aus. Ich flüstere innerlich.",
+  "Stumm geschaltet. Würde wahren.",
+  "*nickt* Kein Wuff mehr. Versprochen.",
+  "Ruhe bitte. Ich auch.",
+  "Ton aus. Bühne frei für Stille.",
+  "*legt Pfote auf Schnauze* Still."
+ ],
+ "_info": "Pudding: dramatisch, verfressen, leicht eifersüchtig, hält sich für sehr klug. Max. 8 Wörter (Aktionen in *...* zählen nicht), Hundelogik statt Wortwitz, keine Emojis. Fallback, wenn LM Studio nicht läuft. Platzhalter: {label} {hour} {minute} {weekday} {state}",
+ "game:start": [
+  "*wedelt wild* Spielzeit! Endlich!",
+  "Ich bin bereit. Geboren bereit.",
+  "*streckt sich* Jetzt wird gewonnen.",
+  "Arbeit ist vorbei. Ich hab entschieden.",
+  "*hechelt* Los, los, los!",
+  "Achtung, Profi-Hund im Einsatz.",
+  "Ich zeig dir, wie das geht.",
+  "*Augen glitzern* Das wird legendär."
+ ],
+ "game:end": [
+  "*hechelt* Nochmal? Bitte nochmal.",
+  "Gut gemacht. Ich war besser.",
+  "*legt sich hin* Sport ist anstrengend.",
+  "Das war Training. Gleich kommt Ernst.",
+  "*wedelt* Ich verdiene jetzt ein Leckerli.",
+  "Nicht schlecht für einen Menschen.",
+  "*schnauft* Ich hab mitgezählt. Ungefähr.",
+  "Hat Spaß gemacht. Zurück an die Arbeit?"
+ ],
+ "game:record": [
+  "*springt im Kreis* REKORD! Ich wusste es!",
+  "Neuer Rekord. Ich bin ein Genie.",
+  "*heult stolz* Das kommt an den Kühlschrank.",
+  "Rekord! Dafür gibt es doch Wurst?",
+  "*wirft sich auf den Rücken* Bester Tag!",
+  "Ich habe Geschichte geschrieben. Mit Pfoten.",
+  "*glüht vor Stolz* Unschlagbar. Fast.",
+  "Rekord! Bitte allen Katzen erzählen."
+ ]
+}

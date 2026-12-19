@@ -1,0 +1,10 @@
+{
+ "pet:click": {
+  "state": "happy",
+  "duration": 3
+ },
+ "pet:wake": {
+  "state": "idle",
+  "duration": 3
+ }
+}

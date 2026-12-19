@@ -1,0 +1,7 @@
+.DS_Store
+pet/.godot/
+pet/**/*.import
+helper/pudding-desktop
+art/preview.png
+art/preview_game.png
+art/preview/

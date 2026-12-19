@@ -1,0 +1,50 @@
+{
+  "_info": "Pudding Fun: Einstellungen. Nach Änderungen Pudding neu starten.",
+  "home": {
+    "_info": "Puddings Zuhause am unteren Rand, als Anteil der Bildschirmbreite (0 = links, 1 = rechts). Dort läuft und schläft er meistens, auf Fenster springt er nur in der Nähe.",
+    "from": 0.88,
+    "to": 1.0
+  },
+  "break": {
+    "_info": "Pausen-Erinnerung: nach after_min Minuten ohne Pause (pause_min ohne Maus/Tastatur) bringt Pudding einen Ball. Danach alle repeat_min erneut.",
+    "enabled": true,
+    "after_min": 90,
+    "pause_min": 5,
+    "repeat_min": 30
+  },
+  "daily": {
+    "_info": "Tagesrhythmus (Uhrzeit, 24 h): morgens verschlafen, mittags hungrig, abends müde.",
+    "enabled": true,
+    "morning": [
+      6,
+      10
+    ],
+    "lunch": [
+      11.5,
+      13.5
+    ],
+    "night_from": 22
+  },
+  "rainbow": {
+    "_info": "Ab und zu fliegt Pudding mit Regenbogen quer über den Bildschirm. Abstand in Minuten (zufällig dazwischen).",
+    "enabled": true,
+    "every_min": [
+      25,
+      60
+    ]
+  },
+  "tricks": {
+    "_info": "Rolle über das Menü. Danach wartet er praise_window_s Sekunden auf ein Lob (Klick auf ihn).",
+    "praise_window_s": 5
+  },
+  "speech": {
+    "_info": "Höchstens ein Spruch in diesem Abstand, sonst nur Animation. Spiel-Start, Spiel-Ende und Tschüss sagt er immer.",
+    "min_interval_s": 180
+  },
+  "sound": {
+    "_info": "Nur zwei leise Geräusche: ein 'Wuff' bei Komm her und ein kleines Fiepen beim Klick auf den Hund. Menü → Stumm schaltet sie ab.",
+    "enabled": true,
+    "volume": 0.2,
+    "click_sound_cooldown_s": 8
+  }
+}
